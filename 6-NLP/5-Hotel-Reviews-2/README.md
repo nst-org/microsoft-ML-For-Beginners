@@ -254,7 +254,7 @@ nltk.download('vader_lexicon')
 # Load the filtered hotel reviews from CSV
 df = pd.read_csv('../../data/Hotel_Reviews_Filtered.csv')
 
-# You code will be added here
+# Your code will be added here
 
 
 # Finally remember to save the hotel reviews with new NLP data added
