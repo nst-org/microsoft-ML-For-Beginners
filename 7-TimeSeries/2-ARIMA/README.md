@@ -205,6 +205,8 @@ Now you need to follow several steps
 
     A table of results is printed.
 
+    > 🎓 How to read these two tuples: `order = (p, d, q) = (4, 1, 0)` means the model looks back at the last 4 hours (AR), differences the data once (I), and uses no moving-average terms (MA). `seasonal_order = (P, D, Q, s) = (1, 1, 0, 24)` does the same for the repeating daily pattern, and `s = 24` because the data is hourly, so one season is 24 steps long.
+
 You've built your first model! Now we need to find a way to evaluate it.
 
 ### Evaluate your model
