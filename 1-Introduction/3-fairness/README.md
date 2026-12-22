@@ -22,9 +22,9 @@ In this lesson, you will:
 
 ## Prerequisite
 
-As a prerequisite, please take the "Responsible AI Principles" Learn Path and watch the video below on the topic:
+As a prerequisite, complete the Microsoft Learn module below and watch the video on responsible AI:
 
-Learn more about Responsible AI by following this [Learning Path](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77952-leestott)
+[Embrace responsible AI principles and practices](https://learn.microsoft.com/en-us/training/modules/embrace-responsible-ai-principles-practices/?WT.mc_id=academic-77952-leestott)
 
 [![Microsoft's Approach to Responsible AI](https://img.youtube.com/vi/dnC8-uUZXSc/0.jpg)](https://youtu.be/dnC8-uUZXSc "Microsoft's Approach to Responsible AI")
 
